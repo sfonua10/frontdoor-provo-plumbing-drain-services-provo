@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Provo Plumbing Drain Services | ★ 5.0 Rated | Provo, UT</title>
+  <meta name="description" content="Provo's top-rated plumber with a perfect 5.0 Google rating. Expert drain cleaning, water heater repair, leak detection & 24/7 emergency service. Call (801) 877-5175." />
+  <meta property="og:title" content="Provo Plumbing Drain Services — Provo, UT" />
+  <meta property="og:description" content="Five-star plumbing in Provo, UT. Drain cleaning, water heaters, leak detection & emergency service. Call (801) 877-5175." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy:         #1C2D3E;
+      --navy-deep:    #0F1C29;
+      --copper:       #B8692A;
+      --copper-mid:   #D07E30;
+      --copper-light: #EDA04A;
+      --cream:        #F8F4EE;
+      --warm-gray:    #EAE4D8;
+      --text:         #1C2D3E;
+      --text-mid:     #4D6070;
+      --white:        #FFFFFF;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Lora', Georgia, serif;
+      color: var(--text);
+      background: var(--cream);
+      line-height: 1.6;
+    }
+
+    /* ── HEADER ── */
+    .site-header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      background: rgba(15, 28, 41, 0.96);
+      backdrop-filter: blur(10px);
+      padding: 14px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid rgba(184, 105, 42, 0.2);
+    }
+
+    .logo {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--white);
+      text-decoration: none;
+    }
+
+    .logo span { color: var(--copper-light); }
+
+    .header-phone {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: 0.05em;
+      color: var(--copper-light);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .header-phone:hover { color: var(--white); }
+
+    /* ── HERO ── */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 130px 24px 100px;
+      position: relative;
+      overflow: hidden;
+      background-color: var(--navy-deep);
+      background-image:
+        linear-gradient(rgba(184, 105, 42, 0.06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(184, 105, 42, 0.06) 1px, transparent 1px);
+      background-size: 48px 48px;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 60% 60% at 15% 60%, rgba(184, 105, 42, 0.18) 0%, transparent 70%),
+        radial-gradient(ellipse 40% 50% at 85% 20%, rgba(28, 45, 62, 0.9) 0%, transparent 60%);
+      pointer-events: none;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 800px;
+    }
+
+    .hero-eyebrow {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 600;
+      font-size: clamp(0.75rem, 2vw, 0.9rem);
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: var(--copper-light);
+      margin-bottom: 20px;
+      animation: fadeUp 0.6s ease both;
+      animation-delay: 0.05s;
+    }
+
+    .hero-title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 800;
+      font-size: clamp(3.8rem, 12vw, 8.5rem);
+      line-height: 0.9;
+      letter-spacing: -0.02em;
+      text-transform: uppercase;
+      color: var(--white);
+      margin-bottom: 6px;
+      animation: fadeUp 0.6s ease both;
+      animation-delay: 0.15s;
+    }
+
+    .hero-title .drain {
+      color: var(--copper-light);
+      display: block;
+    }
+
+    .hero-pipe {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0;
+      margin: 28px auto;
+      animation: fadeUp 0.6s ease both;
+      animation-delay: 0.28s;
+    }
+
+    .pipe-end {
+      width: 10px; height: 10px;
+      border-radius: 50%;
+      background: var(--copper);
+    }
+
+    .pipe-line {
+      height: 2px;
+      width: 60px;
+      background: linear-gradient(90deg, var(--copper), var(--copper-light), var(--copper));
+    }
+
+    .pipe-elbow {
+      width: 10px; height: 10px;
+      border-right: 2px solid var(--copper);
+      border-top: 2px solid var(--copper);
+      border-radius: 0 4px 0 0;
+      transform: rotate(45deg);
+      margin: 0 8px;
+    }
+
+    .hero-tagline {
+      font-style: italic;
+      font-size: clamp(1.05rem, 2.8vw, 1.4rem);
+      color: rgba(255, 255, 255, 0.78);
+      margin-bottom: 32px;
+      animation: fadeUp 0.6s ease both;
+      animation-delay: 0.38s;
+    }
+
+    .rating-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(237, 160, 74, 0.35);
+      border-radius: 60px;
+      padding: 10px 24px;
+      margin-bottom: 36px;
+      animation: fadeUp 0.6s ease both;
+      animation-delay: 0.48s;
+    }
+
+    .rating-stars { color: var(--copper-light); font-size: 1rem; letter-spacing: 3px; }
+
+    .rating-score {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 800;
+      font-size: 1.25rem;
+      color: var(--white);
+      letter-spacing: 0.02em;
+    }
+
+    .rating-count {
+      font-size: 0.85rem;
+      color: rgba(255, 255, 255, 0.5);
+      font-family: 'Barlow Condensed', sans-serif;
+      letter-spacing: 0.05em;
+    }
+
+    .hero-ctas {
+      display: flex;
+      gap: 14px;
+      justify-content: center;
+      flex-wrap: wrap;
+      animation: fadeUp 0.6s ease both;
+      animation-delay: 0.58s;
+    }
+
+    .btn {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      text-decoration: none;
+      padding: 15px 36px;
+      border-radius: 3px;
+      display: inline-block;
+      transition: all 0.2s ease;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background: var(--copper);
+      color: var(--white);
+      border: 2px solid var(--copper);
+    }
+
+    .btn-primary:hover {
+      background: var(--copper-mid);
+      border-color: var(--copper-mid);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(184, 105, 42, 0.4);
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: rgba(255, 255, 255, 0.85);
+      border: 2px solid rgba(255, 255, 255, 0.25);
+    }
+
+    .btn-ghost:hover {
+      border-color: rgba(255, 255, 255, 0.6);
+      color: var(--white);
+    }
+
+    /* ── TRUST BAR ── */
+    .trust-bar {
+      background: var(--copper);
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: clamp(12px, 3vw, 40px);
+      flex-wrap: wrap;
+    }
+
+    .trust-item {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: clamp(0.8rem, 1.8vw, 0.95rem);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .trust-check {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 16px; height: 16px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.2);
+      font-size: 0.65rem;
+      flex-shrink: 0;
+    }
+
+    .trust-sep {
+      color: rgba(255,255,255,0.3);
+      font-weight: 300;
+      font-size: 1.1rem;
+    }
+
+    /* ── SECTION BASE ── */
+    section { padding: clamp(64px, 8vw, 96px) 24px; }
+
+    .inner { max-width: 1100px; margin: 0 auto; }
+
+    .section-label {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 600;
+      font-size: 0.78rem;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--copper);
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 800;
+      font-size: clamp(2.2rem, 5.5vw, 3.8rem);
+      line-height: 0.95;
+      letter-spacing: -0.01em;
+      text-transform: uppercase;
+      color: var(--navy);
+      margin-bottom: 18px;
+    }
+
+    .section-sub {
+      font-size: clamp(0.95rem, 2.2vw, 1.05rem);
+      color: var(--text-mid);
+      max-width: 520px;
+      line-height: 1.75;
+    }
+
+    /* ── SERVICES ── */
+    .services { background: var(--cream); }
+
+    .services-header { margin-bottom: 52px; }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 20px;
+    }
+
+    .service-card {
+      background: var(--white);
+      border: 1px solid var(--warm-gray);
+      border-top: 3px solid transparent;
+      border-radius: 4px;
+      padding: 32px 28px 28px;
+      transition: all 0.25s ease;
+      position: relative;
+    }
+
+    .service-card:hover {
+      border-top-color: var(--copper);
+      transform: translateY(-5px);
+      box-shadow: 0 16px 48px rgba(28, 45, 62, 0.09);
+    }
+
+    .service-num {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 800;
+      font-size: 3.5rem;
+      line-height: 1;
+      color: var(--warm-gray);
+      margin-bottom: 12px;
+      letter-spacing: -0.02em;
+    }
+
+    .service-name {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: 1.3rem;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .service-desc {
+      font-size: 0.93rem;
+      color: var(--text-mid);
+      line-height: 1.7;
+    }
+
+    /* ── WHY US ── */
+    .why-us { background: var(--navy); }
+
+    .why-us .section-label { color: var(--copper-light); }
+
+    .why-us .section-title { color: var(--white); }
+
+    .why-us .section-sub { color: rgba(255,255,255,0.55); max-width: 580px; }
+
+    .why-header { margin-bottom: 52px; }
+
+    .pillars {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1px;
+      background: rgba(255,255,255,0.08);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+
+    .pillar {
+      padding: 40px 32px;
+      background: rgba(255,255,255,0.025);
+      transition: background 0.2s;
+    }
+
+    .pillar:hover { background: rgba(255,255,255,0.05); }
+
+    .pillar-glyph {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 800;
+      font-size: 2.8rem;
+      color: var(--copper);
+      line-height: 1;
+      margin-bottom: 16px;
+    }
+
+    .pillar-title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: 1.2rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--copper-light);
+      margin-bottom: 10px;
+    }
+
+    .pillar-text {
+      font-size: 0.93rem;
+      color: rgba(255,255,255,0.58);
+      line-height: 1.75;
+    }
+
+    /* ── CTA ── */
+    .cta-section { background: var(--cream); }
+
+    .cta-box {
+      background: var(--navy-deep);
+      border-radius: 6px;
+      padding: clamp(48px, 7vw, 72px) 32px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-box::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--copper), var(--copper-light), var(--copper-mid), var(--copper));
+    }
+
+    .cta-box .section-title { color: var(--white); margin-bottom: 8px; }
+
+    .cta-tagline {
+      font-style: italic;
+      color: rgba(255,255,255,0.5);
+      font-size: 1rem;
+      margin-bottom: 28px;
+    }
+
+    .cta-phone {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 800;
+      font-size: clamp(2.8rem, 9vw, 5.5rem);
+      letter-spacing: 0.04em;
+      color: var(--copper-light);
+      text-decoration: none;
+      display: block;
+      margin-bottom: 28px;
+      line-height: 1;
+      transition: color 0.2s;
+    }
+
+    .cta-phone:hover { color: var(--white); }
+
+    .cta-address {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 600;
+      font-size: 0.9rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.35);
+      text-decoration: none;
+      display: block;
+      transition: color 0.2s;
+      margin-bottom: 28px;
+    }
+
+    .cta-address:hover { color: rgba(255,255,255,0.65); }
+
+    /* ── FOOTER ── */
+    .site-footer {
+      background: var(--navy-deep);
+      padding: 32px 24px;
+      text-align: center;
+      border-top: 1px solid rgba(255,255,255,0.05);
+    }
+
+    .footer-name {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.7);
+      margin-bottom: 6px;
+    }
+
+    .footer-info {
+      font-size: 0.82rem;
+      color: rgba(255,255,255,0.3);
+      margin-bottom: 14px;
+    }
+
+    .footer-credit {
+      font-size: 0.75rem;
+      color: rgba(255,255,255,0.2);
+    }
+
+    .footer-credit a {
+      color: var(--copper);
+      text-decoration: none;
+    }
+
+    .footer-credit a:hover { color: var(--copper-light); }
+
+    /* ── MOBILE STICKY BAR ── */
+    .sticky-call {
+      display: none;
+      position: fixed;
+      bottom: 0; left: 0; right: 0;
+      z-index: 200;
+      background: var(--copper);
+      padding: 0;
+    }
+
+    .sticky-call a {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 24px 16px;
+      text-decoration: none;
+      gap: 2px;
+    }
+
+    .sticky-label {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 800;
+      font-size: 1.2rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--white);
+    }
+
+    .sticky-sub {
+      font-size: 0.72rem;
+      color: rgba(255,255,255,0.72);
+      letter-spacing: 0.06em;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+
+    /* ── ANIMATION ── */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 768px) {
+      .header-phone { display: none; }
+      .trust-sep { display: none; }
+    }
+
+    @media (max-width: 640px) {
+      .sticky-call { display: block; }
+      body { padding-bottom: 72px; }
+      .hero-title { font-size: clamp(3.5rem, 16vw, 5.5rem); }
+      .services-grid { grid-template-columns: 1fr; }
+      .pillars { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Mobile Sticky Call Bar -->
+  <div class="sticky-call" aria-label="Call us">
+    <a href="tel:+18018775175">
+      <span class="sticky-label">Call (801) 877-5175</span>
+      <span class="sticky-sub">Tap to call — we answer</span>
+    </a>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <a href="#" class="logo">Provo <span>Plumbing</span></a>
+    <a href="tel:+18018775175" class="header-phone">(801) 877-5175</a>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" aria-label="Hero">
+    <div class="hero-content">
+      <p class="hero-eyebrow">Provo, Utah · Licensed & Insured</p>
+
+      <h1 class="hero-title">
+        Provo<br>Plumbing<br>
+        <span class="drain">Drain</span>
+      </h1>
+
+      <div class="hero-pipe" aria-hidden="true">
+        <div class="pipe-end"></div>
+        <div class="pipe-line"></div>
+        <div class="pipe-elbow"></div>
+        <div class="pipe-line"></div>
+        <div class="pipe-end"></div>
+      </div>
+
+      <p class="hero-tagline">"Flow restored. Every single time."</p>
+
+      <div class="rating-badge" role="img" aria-label="5.0 stars, 32 Google reviews">
+        <span class="rating-stars">★★★★★</span>
+        <span class="rating-score">5.0</span>
+        <span class="rating-count">· 32 Google Reviews</span>
+      </div>
+
+      <div class="hero-ctas">
+        <a href="tel:+18018775175" class="btn btn-primary">Call Now</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=282%20W%20River%20Bend%20Ln%20Suite%20230%2C%20Provo%2C%20UT%2084604%2C%20USA" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">Get Directions</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Bar -->
+  <div class="trust-bar" role="list">
+    <span class="trust-item" role="listitem"><span class="trust-check">✓</span> Licensed & Insured</span>
+    <span class="trust-sep" aria-hidden="true">|</span>
+    <span class="trust-item" role="listitem"><span class="trust-check">✓</span> Same-Day Service</span>
+    <span class="trust-sep" aria-hidden="true">|</span>
+    <span class="trust-item" role="listitem"><span class="trust-check">✓</span> Free Estimates</span>
+    <span class="trust-sep" aria-hidden="true">|</span>
+    <span class="trust-item" role="listitem"><span class="trust-check">✓</span> 24/7 Emergency</span>
+  </div>
+
+  <!-- Services -->
+  <section class="services" id="services" aria-labelledby="services-title">
+    <div class="inner">
+      <div class="services-header">
+        <p class="section-label">What We Do</p>
+        <h2 class="section-title" id="services-title">Expert Plumbing,<br>Top to Bottom</h2>
+        <p class="section-sub">From slow drains to burst pipes, we handle it all — quickly, cleanly, and with the care your home deserves.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card">
+          <div class="service-num">01</div>
+          <h3 class="service-name">Drain Cleaning & Unclogging</h3>
+          <p class="service-desc">Slow or fully blocked drains cleared fast. Professional-grade equipment cuts through grease, hair, roots, and years of buildup — for good.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-num">02</div>
+          <h3 class="service-name">Water Heater Repair & Replacement</h3>
+          <p class="service-desc">No hot water? We diagnose and fix all makes and models. Tankless upgrades available to cut your energy bill and end cold showers permanently.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-num">03</div>
+          <h3 class="service-name">Leak Detection & Repair</h3>
+          <p class="service-desc">Hidden leaks cause serious damage fast. We locate and fix leaks behind walls, under slabs, and in hard-to-reach places before they cost you more.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-num">04</div>
+          <h3 class="service-name">Pipe Repair & Replacement</h3>
+          <p class="service-desc">Cracked, corroded, or frozen pipes repaired correctly the first time, using materials built for Utah's climate and your home's long-term needs.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-num">05</div>
+          <h3 class="service-name">Toilet & Fixture Installation</h3>
+          <p class="service-desc">New toilets, faucets, sinks, and bath fixtures installed cleanly and correctly. We leave your space cleaner than we found it — every time.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-num">06</div>
+          <h3 class="service-name">Emergency Plumbing</h3>
+          <p class="service-desc">Plumbing emergencies don't wait for business hours. Neither do we. Call anytime — we'll be there when it matters most.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="why-us" id="about" aria-labelledby="why-title">
+    <div class="inner">
+      <div class="why-header">
+        <p class="section-label">Why Provo Chooses Us</p>
+        <h2 class="section-title" id="why-title">Five Stars.<br>Every Time.</h2>
+        <p class="section-sub">32 Google reviews. A perfect 5.0. Those numbers come from showing up on time, doing the job right, and treating every home like it's our own.</p>
+      </div>
+
+      <div class="pillars">
+        <div class="pillar">
+          <div class="pillar-glyph">5.0</div>
+          <h3 class="pillar-title">Perfect Rating</h3>
+          <p class="pillar-text">A flawless 5.0 average across 32 Google reviews isn't luck — it's a commitment to quality work and honest pricing on every single job.</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar-glyph">⚡</div>
+          <h3 class="pillar-title">Prompt & Reliable</h3>
+          <p class="pillar-text">We know your time is valuable. We show up when we say we will, work efficiently, and never leave a job half-done.</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar-glyph">⌂</div>
+          <h3 class="pillar-title">Local & Personal</h3>
+          <p class="pillar-text">We're Provo people. When you call, you're talking to someone who knows this community — not a call center three states away.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section" id="contact" aria-labelledby="cta-title">
+    <div class="inner">
+      <div class="cta-box">
+        <p class="section-label" style="color: var(--copper-light);">Ready to Get Started?</p>
+        <h2 class="section-title" id="cta-title">Give Us a Call</h2>
+        <p class="cta-tagline">Available for emergencies · Free estimates · Provo, UT</p>
+        <a href="tel:+18018775175" class="cta-phone">(801) 877-5175</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=282%20W%20River%20Bend%20Ln%20Suite%20230%2C%20Provo%2C%20UT%2084604%2C%20USA" target="_blank" rel="noopener noreferrer" class="cta-address">
+          282 W River Bend Ln, Suite 230 · Provo, UT 84604 ↗
+        </a>
+        <a href="tel:+18018775175" class="btn btn-primary">Call Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <p class="footer-name">Provo Plumbing Drain Services</p>
+    <p class="footer-info">282 W River Bend Ln Suite 230, Provo, UT 84604 · (801) 877-5175</p>
+    <p class="footer-credit">Built with <a href="https://github.com/saiafonua/frontdoor">Frontdoor</a></p>
+  </footer>
+
+</body>
+</html>
